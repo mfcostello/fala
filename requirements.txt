@@ -1,0 +1,7 @@
+anthropic
+faster-whisper
+sounddevice
+numpy
+piper-tts
+edge-tts
+qrcode

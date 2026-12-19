@@ -1,0 +1,16 @@
+# Entorno y caché
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Personal: tu progreso y los certificados del modo móvil (¡la clave privada!)
+mistakes.db*
+certs/
+
+# Voces descargadas (se bajan solas); solo se sube la configuración
+voices/*
+!voices/elevenlabs.json
+
+# Publicación programada (local)
+.publicar/
