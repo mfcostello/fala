@@ -86,7 +86,8 @@ Each script also names its rules in a `Playbook rules:` line at the top; `tests/
 | `Abrir tutor.command` | launcher: double-click to start the server and open the browser | UI-01 |
 | `tests/` | proof: the automated checks behind section 7 | section 7 |
 | `requirements.txt` | config: the local dependencies | P-01, P-02, P-03 |
-| `README.md` | doc: setup, use, and "What makes it European Portuguese" | all |
+| `README.md` | doc: what it is (for readers new to the project), how it works, setup, use, and "What makes it European Portuguese" | all |
+| `docs/screenshots/` | doc: the README screenshots (home, a conversation with corrections, progress), taken with demo data and a scripted tutor | UI-02, UI-04, UI-08 |
 
 Data, not tools: `voices/` (downloaded voice, `cache/` of spoken lines), `mistakes.db` (your log), `.venv/`.
 
