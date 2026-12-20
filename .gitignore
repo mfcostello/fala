@@ -14,3 +14,9 @@ voices/*
 
 # Publicación programada (local)
 .publicar/
+
+# Secretos
+.env
+.env.*
+*.pem
+*.key

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- Playbook rules: UI-01, UI-02, UI-05, UI-06, UI-14 -->
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="theme-color" content="#1D5E84">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FALA! · português de Portugal</title>
+  <link rel="icon" href="submark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/">
+      <img src="logotype.svg" alt="FALA!" class="brand-logo">
+      <span class="brand-sub">português<br>de Portugal</span>
+    </a>
+    <div class="top-right">
+      <span class="chip streak" id="streak" title="Dias seguidos">0</span>
+      <button class="chip" id="movil" title="Abrir no iPhone" hidden>Telemóvel</button>
+      <button class="chip level" id="level" title="Nível">A0</button>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <a href="#/" data-tab="inicio"><span>Início</span><small class="es">Inicio</small></a>
+    <a href="#/falar" data-tab="falar"><span>Falar</span><small class="es">Hablar</small></a>
+    <a href="#/ouvir" data-tab="ouvir"><span>Ouvir</span><small class="es">Escuchar</small></a>
+    <a href="#/rever" data-tab="rever"><span>Rever</span><small class="es">Repasar</small></a>
+    <a href="#/progresso" data-tab="progresso"><span>Progresso</span><small class="es">Progreso</small></a>
+  </nav>
+
+  <main id="view" class="view"></main>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

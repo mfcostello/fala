@@ -1,0 +1,20 @@
+{
+  "model": "eleven_multilingual_v2",
+  "voices": {
+    "joana": {
+      "id": "kUd9pEWar2e71yJYRR69",
+      "name": "Bárbara - Calm European Portuguese",
+      "evidence": "verified language pt, locale 'pt-PT', accent 'european'"
+    },
+    "tugao": {
+      "id": "DMcOknq8n1B6XshFIJKJ",
+      "name": "Patricio Brito - Warm and Friendly",
+      "evidence": "verified language pt, locale 'pt-PT', accent 'european'"
+    },
+    "joana-mac": {
+      "id": "nJ5NFqyKb8kn9JBPmo6i",
+      "name": "Joana - Natural and gentle",
+      "evidence": "verified language pt, locale 'pt-PT', accent 'european'"
+    }
+  }
+}
